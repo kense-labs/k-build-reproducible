@@ -1,6 +1,6 @@
 # k-build-reproducible
 
-K0894 · 产物一致性比较 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0894 · 产物一致性比较 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 可重现构建产物一致性比较器，对比两次隔离构建的字节长度与摘要指纹，区分长度漂移与内容漂移并给出严格通过判定。
 
@@ -11,7 +11,7 @@ K0894 · 产物一致性比较 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import build_reproducible;`：
 
 ```sh
-k add kense-labs/k-build-reproducible --version "^0.1.0"
+k add kense-labs/k-build-reproducible --version "^0.1.1"
 k lock
 k audit
 ```
