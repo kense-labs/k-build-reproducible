@@ -1,4 +1,4 @@
-namespace core;
+namespace build_reproducible_core;
 
 import std;
 
