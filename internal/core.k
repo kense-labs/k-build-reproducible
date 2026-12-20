@@ -1,0 +1,7 @@
+namespace core;
+
+import std;
+
+fn valid_artifact(size: i64, digest: i64) -> bool {
+    return size > 0 && digest > 0;
+}
