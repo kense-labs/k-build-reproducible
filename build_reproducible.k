@@ -9,7 +9,7 @@ struct ReproReport {
     reproducible: bool = false,
 }
 
-fn reproducible_diagnostic(rc: i64) -> const u8[:] {
+inline fn reproducible_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_artifact_metadata"; }
     if rc == 2 { return "artifact_size_drift"; }
@@ -17,7 +17,7 @@ fn reproducible_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn compare_outputs(size_a: i64, digest_a: i64, size_b: i64, digest_b: i64) -> ReproReport {
+inline fn compare_outputs(size_a: i64, digest_a: i64, size_b: i64, digest_b: i64) -> ReproReport {
     if !build_reproducible_core::valid_artifact(size_a, digest_a) || !build_reproducible_core::valid_artifact(size_b, digest_b) {
         return ReproReport { ok: false, rc: 1, reproducible: false };
     }
